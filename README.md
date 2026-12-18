@@ -54,7 +54,7 @@ Use code with caution.
 
 ## Proxy List
 
-[Want a ready Proxy list? click here](https://github.com/mohamedtechturf/live-proxy-list)
+[Want a ready Proxy list? click to visit live-proxy-list](https://github.com/mohamedtechturf/live-proxy-list)
 
 
 ## Disclaimer
