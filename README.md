@@ -52,6 +52,11 @@ const CONCURRENCY_PER_THREAD = 250;
 ```
 Use code with caution.
 
+## Proxy List
+
+[Want a ready Proxy list? click here](https://github.com/mohamedtechturf/live-proxy-list)
+
+
 ## Disclaimer
 
 Intended strictly for network testing, research, and authorized security auditing. Provided "as-is" under the MIT License.
